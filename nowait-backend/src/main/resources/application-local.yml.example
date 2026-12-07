@@ -1,0 +1,25 @@
+# Modelo de configuração local. Copie este arquivo para "application-local.yml"
+# (mesma pasta) e preencha com os seus próprios valores — esse segundo arquivo
+# é ignorado pelo Git (ver .gitignore) de propósito, para nunca versionar
+# credenciais reais. Nenhum valor abaixo é uma credencial válida.
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/nowait?useUnicode=true&characterEncoding=UTF-8&serverTimezone=America/Sao_Paulo
+    username: SEU_USUARIO_MYSQL
+    password: SUA_SENHA_MYSQL
+
+jwt:
+  # Qualquer string longa e aleatória. Gere uma própria, não reaproveite esta.
+  secret: troque-por-uma-chave-secreta-longa-e-aleatoria
+
+resend:
+  api-key: SUBSTITUA_PELA_SUA_API_KEY_DO_RESEND
+
+cloudinary:
+  cloud-name: SUBSTITUA_PELO_SEU_CLOUD_NAME
+  api-key: SUBSTITUA_PELA_SUA_API_KEY_DO_CLOUDINARY
+  api-secret: SUBSTITUA_PELO_SEU_API_SECRET_DO_CLOUDINARY
+
+app:
+  url: http://localhost:5173
